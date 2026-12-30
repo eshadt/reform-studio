@@ -1,0 +1,147 @@
+/* =====================================================
+   IMAGE PLACEHOLDERS
+   Add image paths in src/config/imagePlaceholders.js.
+===================================================== */
+
+.image-placeholder {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-height: 140px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px dashed #a9b9a7;
+  background: linear-gradient(135deg, #edf2e9, #f4e9df);
+  color: #45634f;
+}
+
+.image-placeholder img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  object-position: center;
+}
+
+.image-placeholder-guide {
+  display: flex;
+  width: min(88%, 330px);
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  padding: 18px;
+  text-align: center;
+}
+
+.image-placeholder-guide strong {
+  font-size: 13px;
+}
+
+.image-placeholder-guide span {
+  color: #718174;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.image-placeholder-guide small {
+  color: #9a765f;
+  font: 9px "DM Mono", monospace;
+  letter-spacing: .04em;
+}
+
+.hero-photo-slot {
+  position: absolute;
+  inset: 44px 8% 38px 8%;
+  z-index: 0;
+  min-height: 0;
+  border-radius: 22px;
+  opacity: .24;
+}
+
+.hero-photo-slot .image-placeholder-guide {
+  width: 80%;
+}
+
+.material-photo-slot {
+  position: absolute;
+  inset: 0;
+  min-height: 0;
+  border: 0;
+  background: transparent;
+  opacity: .86;
+}
+
+.material-photo-slot .image-placeholder-guide {
+  width: 90%;
+  padding: 10px;
+}
+
+.material-photo-slot .image-placeholder-guide span {
+  display: none;
+}
+
+.template-photo-slot {
+  position: absolute;
+  inset: 0;
+  min-height: 0;
+  border: 0;
+  opacity: .74;
+}
+
+.template-photo-slot .image-placeholder-guide {
+  width: 90%;
+}
+
+.about-photo-slot {
+  position: absolute;
+  inset: 0;
+  min-height: 0;
+  border: 0;
+  opacity: .45;
+}
+
+@media (max-width: 700px) {
+  .hero-photo-slot {
+    inset: 60px 4% 35px;
+  }
+}
+
+
+/* ----------------------------------------------------------
+   MATERIAL LIBRARY — REAL PHOTOGRAPH PRESENTATION
+   ---------------------------------------------------------- */
+.material-photo-slot {
+  opacity: 1;
+  border: 0;
+  background: transparent;
+}
+
+.material-photo-slot.has-image {
+  z-index: 0;
+}
+
+.material-photo-slot.has-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: center;
+  opacity: 1;
+  transition: transform 450ms ease;
+}
+
+.material-card:hover .material-photo-slot.has-image img {
+  transform: scale(1.045);
+}
+
+/* Real photographs replace the large decorative material symbol. */
+.material-photo-slot.has-image + .material-emoji {
+  display: none;
+}
+
+/* Keep the small labels readable without washing out the photograph. */
+.material-card-art:has(.material-photo-slot.has-image)::after {
+  pointer-events: none;
+}

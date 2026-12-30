@@ -1,0 +1,98 @@
+/* Brighter light palette, photo presentation and theme toggle.
+   After changing colours here, regenerate or update dark-mode.css. */
+
+:root {
+  --ink: #12382f;
+  --muted: #5d7269;
+  --line: #e4e6d6;
+  --paper: #fffcf4;
+  --green: #0d8a61;
+  --green-dark: #08684a;
+  --sage: #dcf5e6;
+  --orange: #f4673f;
+  --lime: #d4f35a;
+}
+
+/* ---------- Light palette ---------- */
+body {
+  background: #fffaf0;
+  background-image: radial-gradient(ellipse at 8% 4%,#c9f2dc 0,transparent 30%),radial-gradient(ellipse at 94% 16%,#ffd9c7 0,transparent 28%);
+}
+.topbar { background: rgba(255,252,244,.9); border-bottom-color: #f0e6d2; }
+.brand-mark { background: linear-gradient(145deg,#d4f35a,#5fd9a8); color: #08533b; }
+.top-nav button:hover,.top-nav .nav-active { background: #c9f2dc; color: #08684a; }
+.btn-soft { background: #ffe0d3; color: #a83a17; }
+.btn-primary { background: linear-gradient(120deg,#0d8a61,#0f9f8a); box-shadow: 0 8px 22px #0d8a6138; }
+.btn-primary:hover { background: linear-gradient(120deg,#08684a,#0d8572); }
+.hero { background: linear-gradient(115deg,#d9f7e6 0%,#fff3c4 52%,#ffd9cc 100%); }
+.hero:before { background: radial-gradient(circle at 40% 40%,#d4f35a 0,#d4f35a80 35%,#d4f35a00 70%); }
+.hero:after { background: #ff9d7a66; }
+.hero .eyebrow,.page-intro .eyebrow { color: #c2451f; }
+.hero h1 em { color: #0d8a61; }
+.hero h1 em:after { background: #ffc93c; }
+.page-intro h1 em { background: linear-gradient(100deg,#0d8a61 10%,#f4673f 95%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.home-strip { background: #fffcf4; }
+.strip-number { color: #f4673f; }
+.section-block { background: #fffcf4; }
+.material-feature:hover { border-color: #5fd9a8; }
+.about-principles>div:nth-child(1) { background: #dcf5e6; }
+.about-principles>div:nth-child(2) { background: #ffe6da; }
+.about-principles>div:nth-child(3) { background: #ece5ff; }
+.about-principles>div>span { color: #c2451f; }
+.home-cta { background: linear-gradient(120deg,#08684a 0%,#0f8f86 60%,#4b6fd0 100%); }
+
+/* ---------- Homepage photograph ---------- */
+.hero-art .hero-photo-slot {
+  position: relative;
+  inset: auto;
+  display: flex;
+  aspect-ratio: 16 / 11;
+  margin-top: 30px;
+  opacity: 1;
+  border: 6px solid #fff;
+  border-radius: 28px;
+  box-shadow: 0 24px 50px #5a3d2030;
+}
+.hero-art .hero-photo-slot img { position: absolute; inset: 0; object-position: 45% center; }
+.hero-art .hero-collage { height: 130px; margin-top: -55px; z-index: 2; }
+.hero-art .collage-main { left: 25%; top: 0; scale: .46; transform-origin: center; translate: 0 -27%; }
+.hero-art .collage-small { left: 62%; right: auto; top: 0; scale: .6; translate: 0 -17%; }
+.hero-art .collage-swatch { left: 0; bottom: 14px; scale: .8; }
+.hero-art .collage-sticker { right: 0; bottom: 45px; }
+
+/* The caption above the photo sat behind it. */
+.hero-art { display: flex; flex-direction: column; }
+.hero-art .label-top { order: -1; margin: 0 1% 12px; }
+.hero-art .hero-mascot-card { top: -3.2rem; right: -.6rem; }
+.hero-art .hero-photo-slot { margin-top: 0; }
+
+/* ---------- About photograph ---------- */
+.about-art { height: 420px; border-radius: 28px; }
+.about-art .about-photo-slot { opacity: 1; }
+.about-art .about-shape { z-index: 1; mix-blend-mode: normal; pointer-events: none; border: 0; }
+.about-art .a1 { width: 110px; height: 110px; left: -35px; top: -35px; right: auto; bottom: auto; background: #d4f35acc; }
+.about-art .a2 { width: 80px; height: 80px; right: 24px; top: -30px; left: auto; bottom: auto; background: #f4673fcc; }
+.about-art .a3 { width: 120px; height: 120px; right: -40px; bottom: -45px; left: auto; top: auto; background: #0d8a61cc; }
+.about-art span { left: 18px; bottom: 18px; padding: 10px 18px; border-radius: 16px; background: #fffcf4ee; color: #08684a; text-align: left; }
+
+@media (max-width: 600px) {
+  .hero-art .collage-main { scale: .36; }
+  .hero-art .collage-small { scale: .45; }
+  .hero-art .collage-swatch { scale: .65; }
+  .about-art { height: 280px; }
+}
+
+/* ---------- Theme toggle ---------- */
+.top-actions { display: flex; align-items: center; gap: 10px; }
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #e4e6d6;
+  border-radius: 50%;
+  background: #fff1b8;
+  color: #8a5a00;
+  cursor: pointer;
+}

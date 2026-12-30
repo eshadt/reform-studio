@@ -1,0 +1,96 @@
+// Editable starter templates for the Design Studio.
+// Every canvas component references a real material ID from materials.js.
+// Keep each template's materials list in sync with the materialId values below.
+
+export const TEMPLATES = [
+  {
+    id: 'desk-organiser',
+    name: 'Desk organiser',
+    type: 'Functional',
+    desc: 'A desktop organiser concept with a cardboard body, tin-can holder, fabric pocket and wooden divider.',
+    materials: ['cardboard', 'tin-can', 'fabric', 'scrap-wood'],
+    cover: 'organiser',
+    accent: '#B78358',
+    objects: [
+      { materialId: 'cardboard', x: 265, y: 250, width: 370, height: 285, label: 'Cardboard organiser body' },
+      { materialId: 'tin-can', x: 360, y: 165, width: 175, height: 185, label: 'Tin-can holder' },
+      { materialId: 'fabric', x: 465, y: 390, width: 185, height: 115, label: 'Fabric front pocket' },
+      { materialId: 'scrap-wood', x: 280, y: 475, width: 340, height: 42, label: 'Wooden front divider' },
+    ],
+  },
+  {
+    id: 'bottle-planter',
+    name: 'Bottle planter',
+    type: 'Functional',
+    desc: 'A reused bottle planter with a soft fabric band and a curved rope hanger.',
+    materials: ['plastic-bottle', 'fabric', 'rope', 'cork'],
+    cover: 'planter',
+    accent: '#78A68E',
+    objects: [
+      { materialId: 'rope', x: 300, y: 125, width: 300, height: 235, label: 'Curved rope hanger' },
+      { materialId: 'plastic-bottle', x: 355, y: 245, width: 205, height: 275, label: 'Bottle planter body' },
+      { materialId: 'fabric', x: 365, y: 395, width: 190, height: 90, label: 'Fabric wrap' },
+      { materialId: 'cork', x: 395, y: 485, width: 125, height: 55, label: 'Cork base' },
+    ],
+  },
+  {
+    id: 'jar-lantern',
+    name: 'Jar lantern',
+    type: 'Decorative',
+    desc: 'A glass jar lantern with a textile wrap, curved rope handle and cork base detail.',
+    materials: ['glass-jar', 'fabric', 'rope', 'cork'],
+    cover: 'lantern',
+    accent: '#D0A76C',
+    objects: [
+      { materialId: 'rope', x: 295, y: 115, width: 310, height: 235, label: 'Curved rope handle' },
+      { materialId: 'glass-jar', x: 350, y: 220, width: 210, height: 285, label: 'Glass jar body' },
+      { materialId: 'fabric', x: 360, y: 365, width: 195, height: 105, label: 'Fabric lantern wrap' },
+      { materialId: 'cork', x: 395, y: 475, width: 125, height: 55, label: 'Cork base detail' },
+    ],
+  },
+  {
+    id: 'wall-art',
+    name: 'Layered wall art',
+    type: 'Decorative',
+    desc: 'A layered wall-art composition made from paper, fabric, cork and buttons.',
+    materials: ['newspaper', 'fabric', 'cork', 'fabric-button'],
+    cover: 'wallart',
+    accent: '#B77B71',
+    objects: [
+      { materialId: 'newspaper', x: 205, y: 155, width: 490, height: 340, label: 'Layered newspaper backing' },
+      { materialId: 'fabric', x: 285, y: 235, width: 340, height: 225, label: 'Fabric art panel' },
+      { materialId: 'cork', x: 435, y: 285, width: 105, height: 105, label: 'Cork accent' },
+      { materialId: 'fabric-button', x: 535, y: 365, width: 75, height: 75, label: 'Button decoration' },
+    ],
+  },
+  {
+    id: 'storage-box',
+    name: 'Storage box',
+    type: 'Functional',
+    desc: 'A cardboard storage concept with a denim pocket, paper label and wooden trim.',
+    materials: ['cardboard', 'denim', 'newspaper', 'scrap-wood'],
+    cover: 'storage',
+    accent: '#C99B68',
+    objects: [
+      { materialId: 'cardboard', x: 265, y: 205, width: 370, height: 330, label: 'Cardboard storage body' },
+      { materialId: 'scrap-wood', x: 275, y: 220, width: 350, height: 42, label: 'Wooden top trim' },
+      { materialId: 'denim', x: 365, y: 350, width: 180, height: 125, label: 'Denim front pocket' },
+      { materialId: 'newspaper', x: 390, y: 275, width: 130, height: 70, label: 'Paper label' },
+    ],
+  },
+  {
+    id: 'hanging-planter',
+    name: 'Hanging planter',
+    type: 'Functional',
+    desc: 'A bottle planter supported by a flexible rope hanger with fabric and cork details.',
+    materials: ['plastic-bottle', 'rope', 'fabric', 'cork'],
+    cover: 'hanging',
+    accent: '#8BAF78',
+    objects: [
+      { materialId: 'rope', x: 285, y: 110, width: 330, height: 255, label: 'Flexible rope hanger' },
+      { materialId: 'plastic-bottle', x: 355, y: 255, width: 205, height: 260, label: 'Bottle planter body' },
+      { materialId: 'fabric', x: 365, y: 405, width: 185, height: 85, label: 'Fabric planter band' },
+      { materialId: 'cork', x: 395, y: 485, width: 125, height: 55, label: 'Cork detail' },
+    ],
+  },
+];

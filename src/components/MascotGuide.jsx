@@ -1,18 +1,29 @@
+
 import React from 'react';
 
-export default function MascotGuide({ mood = 'waving', message, compact = false, className = '' }) {
+export default function MascotGuide({
+  mood = 'waving',
+  message,
+  compact = false,
+  className = ''
+}) {
+  const base = import.meta.env.BASE_URL;
+
   const poses = {
-    waving: '/images/mascot/sprout-waving.png',
-    thinking: '/images/mascot/sprout-thinking.png',
-    excited: '/images/mascot/sprout-excited.png',
-    sleepy: '/images/mascot/sprout-sleepy.png',
-    holding: '/images/mascot/sprout-holding.webp',
-    exploring: '/images/mascot/sprout-exploring.png',
+    waving: `${base}images/mascot/sprout-waving.png`,
+    thinking: `${base}images/mascot/sprout-thinking.png`,
+    excited: `${base}images/mascot/sprout-excited.png`,
+    sleepy: `${base}images/mascot/sprout-sleepy.png`,
+    holding: `${base}images/mascot/sprout-holding.png`,
+    exploring: `${base}images/mascot/sprout-exploring.png`,
   };
 
   return (
     <aside className={`mascot-guide ${compact ? 'mascot-guide-compact' : ''} ${className}`}>
-      <img src={poses[mood] || poses.waving} alt={`Sprout mascot ${mood}`} />
+      <img
+        src={poses[mood] || poses.waving}
+        alt={`Sprout mascot ${mood}`}
+      />
       {message && <p>{message}</p>}
     </aside>
   );

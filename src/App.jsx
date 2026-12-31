@@ -434,7 +434,7 @@ function App() {
         </div>
         <div className="canvas-scroll">          {project.elements.length === 0 && <section className="canvas-quick-start" aria-label="Quick start for a new canvas">
             <div className="quick-start-mascot-row">
-              <img src="/images/mascot/sprout-thinking.png" alt="Sprout thinking of a new idea" />
+              <img src={`${import.meta.env.BASE_URL}images/mascot/sprout-thinking.png`} alt="Sprout thinking of a new idea" />
               <div><div className="quick-start-kicker"><Sparkles size={15} /> QUICK START</div>
                 <h3>Your canvas is ready for an idea.</h3></div>
             </div>
@@ -609,7 +609,7 @@ function App() {
       </div>
       <div className="hero-art">
         <div className="hero-mascot-card">
-          <img src="/images/mascot/sprout-hero.png" alt="Sprout, the ReForm Studio mascot" />
+          <img src={`${import.meta.env.BASE_URL}images/mascot/sprout-hero.png`} alt="Sprout, the ReForm Studio mascot" />
           <div><b>Hi, I’m Sprout!</b><span>Let’s give materials a new life.</span></div>
         </div>
         {/* IMAGE PLACEHOLDER: homepage hero photo is configured in src/config/imagePlaceholders.js */} <ImagePlaceholder name="homeHero" className="hero-photo-slot" />
@@ -889,7 +889,7 @@ function App() {
       <button className="btn btn-primary" onClick={() => openStudio()}>
         <Plus size={16} /> Create your first design</button>
     </div>}<div className="projects-sprout-note">
-      <img src="/images/mascot/sprout-waving.png" alt="Sprout waving" />
+      <img src={`${import.meta.env.BASE_URL}images/mascot/sprout-waving.png`} alt="Sprout waving" />
       <p><b>A little reminder from Sprout</b><span>Every good idea starts with looking at materials in a new way.</span></p>
     </div><div className="privacy-note">
       <span>
@@ -957,7 +957,7 @@ function App() {
         <h2>Make a new form<br />from an old material.</h2>
       </div>
       <div className="about-bottom-action">
-        <img src="/images/mascot/sprout-holding.png" alt="Sprout holding a recycled creation" />
+        <img src={`${import.meta.env.BASE_URL}images/mascot/sprout-holding.png`} alt="Sprout holding a recycled creation" />
         <button className="btn btn-primary btn-large" onClick={() => openStudio()}>Open the design studio <ArrowRight size={17} />
         </button>
       </div>
